@@ -1,25 +1,23 @@
 {% extends "!layout.html" %}
 
+{#
+  Show a short "Aviso v1, no longer maintained" banner at the top of every
+  page, so readers arriving on an inner page from a search engine see it too.
+  The front page is skipped because it carries the full deprecation notice.
+#}
 {% block document %}
-  <div class="admonition warning">
-    <p class="admonition-title">This documentation is no longer maintained</p>
-    <p>
-      Aviso has been re-engineered and is now developed as two separate,
-      actively maintained projects. This site is frozen and its source
-      repository will be archived soon. Please use the new documentation:
-    </p>
-    <ul>
-      <li>
-        <strong>Aviso client</strong> &mdash;
-        <a href="https://sites.ecmwf.int/docs/aviso-client/main/">documentation</a>,
-        <a href="https://github.com/ecmwf/aviso-client">source code</a>
-      </li>
-      <li>
-        <strong>Aviso server</strong> &mdash;
-        <a href="https://sites.ecmwf.int/docs/aviso-server/main/">documentation</a>,
-        <a href="https://github.com/ecmwf/aviso-server">source code</a>
-      </li>
-    </ul>
-  </div>
-  {{ super() }}
+{% if pagename != master_doc %}
+<div class="admonition warning">
+  <p class="admonition-title">Warning</p>
+  <p>
+    <strong>This documentation is for Aviso v1 (pyaviso), which is no longer
+    maintained.</strong> For the current Aviso, see the
+    <a class="reference external" href="https://sites.ecmwf.int/docs/aviso-client/main/">Aviso client</a>
+    and
+    <a class="reference external" href="https://sites.ecmwf.int/docs/aviso-server/main/">Aviso server</a>
+    documentation.
+  </p>
+</div>
+{% endif %}
+{{ super() }}
 {% endblock %}
