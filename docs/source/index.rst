@@ -3,9 +3,10 @@ Welcome to Aviso's documentation!
 
 .. warning::
 
-   **This documentation is deprecated and will be archived soon.** Aviso is now
-   developed as two separate, actively maintained projects. Please migrate to
-   them:
+   **This documentation is for Aviso v1 (pyaviso), which is no longer
+   maintained.** It is kept for reference only and will be archived soon. Aviso
+   has been re-engineered and is now developed as two separate, actively
+   maintained projects. Please migrate to them:
 
    * **Aviso client** —
      `documentation <https://sites.ecmwf.int/docs/aviso-client/main/>`_,
